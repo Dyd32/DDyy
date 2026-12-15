@@ -201,8 +201,8 @@ function Onboarding() {
           </div>
           <ul className="space-y-1.5 text-sm text-mute">
             <li>✓ 19 bài học ngữ pháp và chiến thuật 7 Part, có bài tập và giải thích</li>
-            <li>✓ 300 từ TOEIC theo 12 chủ đề, ôn bằng thẻ lặp lại ngắt quãng</li>
-            <li>✓ Đề thi thử 200 câu, luyện từng Part, sổ lỗi sai</li>
+            <li>✓ 500 từ TOEIC theo 20 chủ đề + 230 từ HSK 1–3, ôn bằng thẻ lặp lại ngắt quãng</li>
+            <li>✓ 2 đề TOEIC 200 câu + đề trộn ngẫu nhiên, 3 đề HSK, luyện từng Part, sổ lỗi sai</li>
           </ul>
           <button className="btn btn-primary w-full !py-3 text-base" onClick={() => startPlan({ name: name.trim(), start, goal: 'toeic650' })}>
             Bắt đầu lộ trình <Icon name="arrow" size={18} />

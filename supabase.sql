@@ -11,3 +11,7 @@ alter table public.lingomix_state enable row level security;
 drop policy if exists "own data" on public.lingomix_state;
 create policy "own data" on public.lingomix_state
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
+
+-- Project Supabase mới có thể không tự cấp quyền bảng cho người dùng đã đăng nhập
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.lingomix_state to authenticated;
